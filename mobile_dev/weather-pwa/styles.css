@@ -397,3 +397,207 @@ body {
         padding: 14px 22px;
     }
 }
+
+.geo-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    font-size: 1.25rem;
+    color: var(--text-main, #ffffff);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid var(--card-border, rgba(255, 255, 255, 0.15));
+    border-radius: var(--radius-md, 12px);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.geo-btn:hover {
+    background: rgba(255, 255, 255, 0.16);
+    transform: translateY(-1px);
+}
+
+.geo-btn:active {
+    transform: scale(0.96);
+}
+
+/* === ШАГ 3: Камера и предпросмотр фото === */
+.hidden {
+    display: none !important;
+}
+
+.camera-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid var(--card-border);
+    padding-top: 20px;
+}
+
+.camera-btn {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.camera-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: var(--accent-primary);
+}
+
+.camera-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 10px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--card-border);
+}
+
+#camera-video {
+    width: 100%;
+    border-radius: var(--radius-sm);
+    background: #000;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+.camera-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.capture-btn {
+    flex: 2;
+    padding: 10px;
+    font-weight: 700;
+    color: #fff;
+    background: var(--success);
+    border: none;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.capture-btn:hover {
+    filter: brightness(1.1);
+}
+
+.close-btn {
+    flex: 1;
+    padding: 10px;
+    font-weight: 600;
+    color: #fca5a5;
+    background: rgba(239, 68, 68, 0.15);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.photo-result {
+    position: relative;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    animation: card-appear 0.4s ease;
+}
+
+#captured-photo {
+    width: 100%;
+    display: block;
+    border-radius: var(--radius-md);
+}
+
+.photo-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgba(8, 12, 20, 0.75);
+    backdrop-filter: blur(8px);
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Детектеры тряски */
+.shake-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.shake-btn {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+    background: rgba(129, 140, 248, 0.12);
+    border: 1px solid rgba(129, 140, 248, 0.35);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.shake-btn:hover {
+    background: rgba(129, 140, 248, 0.22);
+    border-color: var(--accent-secondary);
+}
+
+.shake-btn.active {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.35), rgba(217, 70, 239, 0.35));
+    border-color: #d946ef;
+    box-shadow: 0 0 20px rgba(217, 70, 239, 0.3);
+}
+
+.shake-status {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--accent-primary);
+    animation: pulse-dot 2s infinite;
+}
+
+#weather-container.shuffling {
+    animation: card-shuffle 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+    border-color: var(--accent-primary);
+}
+
+@keyframes card-shuffle {
+
+    0%,
+    100% {
+        transform: translateX(0) rotate(0deg);
+    }
+
+    15% {
+        transform: translateX(-8px) rotate(-2deg);
+    }
+
+    30% {
+        transform: translateX(8px) rotate(2deg);
+    }
+
+    45% {
+        transform: translateX(-6px) rotate(-1.5deg);
+    }
+
+    60% {
+        transform: translateX(6px) rotate(1.5deg);
+    }
+
+    75% {
+        transform: translateX(-3px) rotate(-0.5deg);
+    }
+}

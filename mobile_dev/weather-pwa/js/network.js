@@ -11,7 +11,7 @@ async function fetchWithRetry(url, options = {}, retries = 3, delay = 1000) {
         }
 
         if (retries > 0) {
-            console.warn(`⚠️ Ошибка сети. Повторяем запрос... Осталось попыток: ${retries}. Задержка: ${delay}ms`);
+            console.warn(`Ошибка сети. Повторяем запрос... Осталось попыток: ${retries}. Задержка: ${delay}ms`);
             await new Promise(resolve => setTimeout(resolve, delay));
             return fetchWithRetry(url, options, retries - 1, delay * 5);
         }
@@ -26,8 +26,9 @@ function updateOnlineStatus() {
         statusEl.textContent = 'Онлайн';
         statusEl.classList.remove('offline');
 
-        const lastCity = cityInput.value.trim();
-        if (lastCity) {
+        const input = document.getElementById('city-input');
+        const lastCity = input ? input.value.trim() : '';
+        if (lastCity && typeof loadWeather === 'function') {
             loadWeather(lastCity);
         }
     } else {
