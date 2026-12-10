@@ -1,0 +1,319 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="1DH94pk0zhkconcEfxOl">
+    <mxGraphModel dx="1965" dy="1101" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="arhiv" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="1 / Архив_читателя" vertex="1">
+          <mxGeometry height="206" width="240" x="1121" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_0" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Архива" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_1" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Старый_ID_читателя" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_2" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ФИО" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_3" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Номер_билета" vertex="1">
+          <mxGeometry height="28" width="240" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_4" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Дата_удаления" vertex="1">
+          <mxGeometry height="28" width="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row_arhiv_5" parent="arhiv" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Пользователь_БД" vertex="1">
+          <mxGeometry height="28" width="240" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_arhiv" parent="arhiv" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="tip_shtrafa" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="2 / Тип_штрафа" vertex="1">
+          <mxGeometry height="122" width="240" x="414" y="401" as="geometry" />
+        </mxCell>
+        <mxCell id="row_tip_shtrafa_0" parent="tip_shtrafa" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Штрафа" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_tip_shtrafa_1" parent="tip_shtrafa" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Название_штрафа" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_tip_shtrafa_2" parent="tip_shtrafa" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Цена" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_tip_shtrafa" parent="tip_shtrafa" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="shtraf" parent="1" style="swimlane;html=1;rounded=1;arcSize=9;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="3 / Штраф" vertex="1">
+          <mxGeometry height="122" width="240" x="781" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="row_shtraf_0" parent="shtraf" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Сдачи (PK, FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_shtraf_1" parent="shtraf" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Штрафа (PK, FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="row_shtraf_2" parent="shtraf" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Сумма_штрафа" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_shtraf" parent="shtraf" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="sdacha" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="4 / Сдача" vertex="1">
+          <mxGeometry height="122" width="240" x="1121" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="row_sdacha_0" parent="sdacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Сдачи" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_sdacha_1" parent="sdacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Выдачи (FK) (AK1)" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_sdacha_2" parent="sdacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Фактическая_дата_возврата" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_sdacha" parent="sdacha" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="chitatel" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="5 / Читатель" vertex="1">
+          <mxGeometry height="234" width="240" x="1480" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_0" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Читателя" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_1" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ФИО" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_2" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Номер_билета (AK1)" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_3" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Дата_рождения" vertex="1">
+          <mxGeometry height="28" width="240" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_4" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Дата_регистрации" vertex="1">
+          <mxGeometry height="28" width="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_5" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Телефон" vertex="1">
+          <mxGeometry height="28" width="240" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="row_chitatel_6" parent="chitatel" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Адрес" vertex="1">
+          <mxGeometry height="28" width="240" y="206" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_chitatel" parent="chitatel" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="vydacha" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="6 / Выдача" vertex="1">
+          <mxGeometry height="206" width="240" x="1480" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_0" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Выдачи" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_1" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Читателя (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_2" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Издания (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_3" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Библиотекаря (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_4" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Дата_выдачи" vertex="1">
+          <mxGeometry height="28" width="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row_vydacha_5" parent="vydacha" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Ожидаемая_дата_возврата" vertex="1">
+          <mxGeometry height="28" width="240" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_vydacha" parent="vydacha" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="avtor_knigi" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="7 / Автор_книги" vertex="1">
+          <mxGeometry height="122" width="240" x="1840" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="row_avtor_knigi_0" parent="avtor_knigi" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Автора_и_Книги" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_avtor_knigi_1" parent="avtor_knigi" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Автора (FK) (AK1)" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_avtor_knigi_2" parent="avtor_knigi" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Книги (FK) (AK1)" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_avtor_knigi" parent="avtor_knigi" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="izdanie" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="8 / Издание" vertex="1">
+          <mxGeometry height="178" width="240" x="1838" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdanie_0" parent="izdanie" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Издания" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdanie_1" parent="izdanie" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Автора_и_Книги (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdanie_2" parent="izdanie" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Серии (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdanie_3" parent="izdanie" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Год_издания" vertex="1">
+          <mxGeometry height="28" width="240" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdanie_4" parent="izdanie" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Цена" vertex="1">
+          <mxGeometry height="28" width="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_izdanie" parent="izdanie" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="bibliotekar" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="9 / Библиотекарь" vertex="1">
+          <mxGeometry height="94" width="240" x="1840" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="row_bibliotekar_0" parent="bibliotekar" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Библиотекаря" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_bibliotekar_1" parent="bibliotekar" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ФИО" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_bibliotekar" parent="bibliotekar" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="avtor" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="10 / Автор" vertex="1">
+          <mxGeometry height="94" width="240" x="2200" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="row_avtor_0" parent="avtor" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Автора" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_avtor_1" parent="avtor" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ФИО" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_avtor" parent="avtor" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="kniga" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="11 / Книга" vertex="1">
+          <mxGeometry height="122" width="240" x="2200" y="164" as="geometry" />
+        </mxCell>
+        <mxCell id="row_kniga_0" parent="kniga" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Книги" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_kniga_1" parent="kniga" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Название" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_kniga_2" parent="kniga" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Жанра (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_kniga" parent="kniga" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="seria" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="12 / Серия" vertex="1">
+          <mxGeometry height="122" width="240" x="2196" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="row_seria_0" parent="seria" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Серии" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_seria_1" parent="seria" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="ID_Издательства (FK)" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="row_seria_2" parent="seria" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Название" vertex="1">
+          <mxGeometry height="28" width="240" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_seria" parent="seria" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="zhanr" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="13 / Жанр" vertex="1">
+          <mxGeometry height="94" width="240" x="2556" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="row_zhanr_0" parent="zhanr" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Жанра" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_zhanr_1" parent="zhanr" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Название" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_zhanr" parent="zhanr" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="izdatelstvo" parent="1" style="swimlane;html=1;rounded=0;startSize=36;horizontal=1;container=1;collapsible=0;fontStyle=1;fontSize=13;fontColor=#FFFFFF;align=center;verticalAlign=middle;fillColor=#1F4E79;swimlaneFillColor=#FFFFFF;strokeColor=#1F4E79;strokeWidth=1.5;" value="14 / Издательство" vertex="1">
+          <mxGeometry height="94" width="240" x="2530" y="369" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdatelstvo_0" parent="izdatelstvo" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=#EEF4FB;top=0;left=0;bottom=1;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;fontStyle=1;" value="ID_Издательства" vertex="1">
+          <mxGeometry height="28" width="240" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="row_izdatelstvo_1" parent="izdatelstvo" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=1;overflow=hidden;fillColor=none;top=0;left=0;bottom=0;right=0;pointerEvents=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=6;fontSize=12;fontColor=#1F2937;strokeColor=#D0D7DE;" value="Название" vertex="1">
+          <mxGeometry height="28" width="240" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="sep_izdatelstvo" parent="izdatelstvo" style="rounded=0;fillColor=#1F4E79;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="2" width="240" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" edge="1" parent="1" source="zhanr" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.531915;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.885246;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;startSize=6;startFill=0;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="kniga" value="относится к / классифицирует">
+          <mxGeometry relative="1" x="0.0492" y="-19" as="geometry">
+            <mxPoint x="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel2" edge="1" parent="1" source="izdatelstvo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.531915;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.655738;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="seria" value="выпускает">
+          <mxGeometry relative="1" x="-0.3684" y="-29" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel3" edge="1" parent="1" source="seria" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.409836;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.606742;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;startSize=6;startFill=0;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="izdanie" value="входит в серию / включает издания">
+          <mxGeometry relative="1" x="-0.0508" y="-19" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel4" edge="1" parent="1" source="avtor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.531915;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.655738;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="avtor_knigi" value="имеет записи об авторах">
+          <mxGeometry relative="1" x="-0.2" y="-10" as="geometry">
+            <mxPoint x="10" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel5" edge="1" parent="1" source="kniga" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.409836;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.885246;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="avtor_knigi" value="имеет записи об авторах">
+          <mxGeometry relative="1" x="0.0526" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel6" edge="1" parent="1" source="avtor_knigi" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.500000;exitY=1.000000;exitDx=0;exitDy=0;entryX=0.500000;entryY=0.000000;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="izdanie" value="имеет издания">
+          <mxGeometry relative="1" x="-0.1212" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel7" edge="1" parent="1" source="chitatel" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.500000;exitY=1.000000;exitDx=0;exitDy=0;entryX=0.500000;entryY=0.000000;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="vydacha" value="получает выдачи">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel8" edge="1" parent="1" source="izdanie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.280899;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.524272;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="vydacha" value="фигурирует в выдачах">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel9" edge="1" parent="1" source="bibliotekar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.531915;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.660194;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;startSize=6;startFill=0;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="vydacha" value="оформляется у / оформляет">
+          <mxGeometry relative="1" x="0.1024" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel10" edge="1" parent="1" source="vydacha" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.242718;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.655738;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;dashed=1;" target="sdacha" value="завершается возвратом">
+          <mxGeometry relative="1" x="-0.1314" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel11" edge="1" parent="1" source="sdacha" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.000000;exitY=0.409836;exitDx=0;exitDy=0;entryX=1.000000;entryY=0.409836;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;" target="shtraf" value="содержит штрафные начисления">
+          <mxGeometry relative="1" x="-0.0741" y="-18" as="geometry">
+            <mxPoint x="18" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel12" edge="1" parent="1" source="tip_shtrafa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.000000;exitY=0.409836;exitDx=0;exitDy=0;entryX=0.000000;entryY=0.639344;entryDx=0;entryDy=0;strokeWidth=1.5;strokeColor=#333333;fontSize=11;fontColor=#222222;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;startArrow=none;endArrow=oval;endSize=6;endFill=1;" target="shtraf" value="используется в начислениях">
+          <mxGeometry relative="1" x="0.1753" y="14" as="geometry">
+            <mxPoint x="14" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cardZ_genre_book" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;fontColor=#000000;spacing=0;" value="Z" vertex="1">
+          <mxGeometry height="18" width="18" x="2530" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="cardZ_series_edition" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;fontColor=#000000;spacing=0;" value="Z" vertex="1">
+          <mxGeometry height="18" width="18" x="2170" y="381" as="geometry" />
+        </mxCell>
+        <mxCell id="cardZ_librarian_issue" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;fontColor=#000000;spacing=0;" value="Z" vertex="1">
+          <mxGeometry height="18" width="18" x="1820" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="cardZ_issue_return" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;fontColor=#000000;spacing=0;" value="Z" vertex="1">
+          <mxGeometry height="18" width="18" x="1370" y="409" as="geometry" />
+        </mxCell>
+        <mxCell id="cardP_book_authorbook" parent="1" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;fontStyle=1;fontSize=12;fontColor=#000000;spacing=0;" value="P" vertex="1">
+          <mxGeometry height="18" width="18" x="2082" y="126" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
