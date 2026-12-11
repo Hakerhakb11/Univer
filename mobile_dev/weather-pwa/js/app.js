@@ -113,7 +113,17 @@ async function loadWeather(city) {
             console.log('Предыдущий запрос был отменен.');
             return;
         }
+
+        const cached = await getWeatherFromCache(city);
+        if (cached) {
+            const { name: cachedName, temp } = cached.data;
+            cityNameEl.textContent = `${cachedName} (из IndexedDB кеша)`;
+            temperatureEl.textContent = `Температура: ${temp} °C (офлайн-режим)`;
+            return;
+        }
+
         temperatureEl.textContent = 'Ошибка поиска города';
+        cityNameEl.textContent = '';
     }
 }
 

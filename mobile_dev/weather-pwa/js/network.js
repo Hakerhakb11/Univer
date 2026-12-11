@@ -1,4 +1,4 @@
-async function fetchWithRetry(url, options = {}, retries = 3, delay = 1000) {
+async function fetchWithRetry(url, options = {}, retries = 2, delay = 500) {
     try {
         const response = await fetch(url, options);
         if (!response.ok) {
@@ -13,7 +13,7 @@ async function fetchWithRetry(url, options = {}, retries = 3, delay = 1000) {
         if (retries > 0) {
             console.warn(`Ошибка сети. Повторяем запрос... Осталось попыток: ${retries}. Задержка: ${delay}ms`);
             await new Promise(resolve => setTimeout(resolve, delay));
-            return fetchWithRetry(url, options, retries - 1, delay * 5);
+            return fetchWithRetry(url, options, retries - 1, delay * 2);
         }
         throw error;
     }
